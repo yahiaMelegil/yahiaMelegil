@@ -11,7 +11,7 @@
 
 &nbsp;
 
-I'm a **Backend-Focused Full-Stack Web Developer** specializing in **Laravel, PHP and MySQL**, with practical knowledge of modern frontend technologies, including React.js, Next.js, JavaScript, HTML and CSS.
+I'm a **Backend-Focused Full-Stack Web Developer** specializing in **Laravel, PHP and MySQL**, with practical knowledge of modern frontend technologies, including React.js, JavaScript, HTML and CSS.
 
 I build integrated web applications, connecting reliable backend systems with responsive, user-focused interfaces, and I understand the full development lifecycle, from planning and data modeling to testing and deployment.
 
@@ -37,7 +37,7 @@ I co-founded and led two team products, [Nervu.AI](https://yahiamohammed.vercel.
 
 <table>
 <tr><th align="left">Backend: primary specialization</th><th align="left">Frontend and full-stack: complementary</th></tr>
-<tr><td width="50%" valign="top"><b>Backend systems</b><br>Structured Laravel back ends with clear layers, validation, authentication and authorization that teams can extend safely.</td><td width="50%" valign="top"><b>Responsive web interfaces</b><br>Mobile-friendly interfaces in React.js, Next.js, JavaScript, HTML, CSS and Tailwind CSS.</td></tr>
+<tr><td width="50%" valign="top"><b>Backend systems</b><br>Structured Laravel back ends with clear layers, validation, authentication and authorization that teams can extend safely.</td><td width="50%" valign="top"><b>Responsive web interfaces</b><br>Mobile-friendly interfaces in React.js, JavaScript, HTML, CSS and Tailwind CSS.</td></tr>
 <tr><td width="50%" valign="top"><b>APIs &amp; integrations</b><br>REST APIs for web clients, plus payments, AI and real-time services connected behind a stable contract.</td><td width="50%" valign="top"><b>Frontend and backend integration</b><br>Interfaces wired to Laravel REST APIs, with authentication, validation and error states handled end to end.</td></tr>
 <tr><td width="50%" valign="top"><b>Data &amp; business workflows</b><br>Relational schemas, business rules and admin dashboards that model real processes and multi-role permissions.</td><td width="50%" valign="top"><b>Full-stack applications</b><br>Complete products, from database to interface, built and shipped as one integrated application.</td></tr>
 <tr><td width="50%" valign="top"><b>E-commerce</b><br>Multi-vendor marketplace flows: catalog, checkout, seller onboarding, moderation and commission tracking.</td><td width="50%" valign="top"><b>AI-powered applications</b><br>Features built on language and speech models, with queued processing and results reported back to users.</td></tr>
@@ -85,7 +85,7 @@ I co-founded and led two team products, [Nervu.AI](https://yahiamohammed.vercel.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/stackcore-dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/stackcore-light.webp">
-  <img src="assets/banners/stackcore-light.webp" alt="Core backend specialization: Laravel, PHP, MySQL, REST APIs. Complementary frontend: HTML5 and CSS3, JavaScript, React.js, Next.js, Tailwind CSS, connected through REST APIs." width="100%">
+  <img src="assets/banners/stackcore-light.webp" alt="Core backend specialization: Laravel, PHP, MySQL, REST APIs. Complementary frontend: HTML5 and CSS3, JavaScript, React.js, Tailwind CSS, connected through REST APIs." width="100%">
 </picture>
 
 <div align="center">
