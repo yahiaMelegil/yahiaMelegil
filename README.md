@@ -4,14 +4,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/hero-light.svg">
-  <img src="assets/banners/hero-light.svg" alt="Yahia M. El-egil. Backend Web Developer, Laravel and PHP. Available for work, remote and worldwide." width="100%">
+  <img src="assets/banners/hero-light.svg" alt="Yahia M. El-egil. Backend-Focused Full-Stack Web Developer: Laravel, PHP and MySQL with practical frontend skills. Available for work, remote and worldwide." width="100%">
 </picture>
 
 </div>
 
 &nbsp;
 
-Backend web developer working mainly with **Laravel and PHP**, with full-stack range in React. I build practical web products (marketplaces, consultation platforms, AI-assisted tools) and spend my time on the parts that keep them dependable: data models, access control, background jobs and clear API contracts.
+I'm a **Backend-Focused Full-Stack Web Developer** specializing in **Laravel, PHP and MySQL**, with practical knowledge of modern frontend technologies, including React.js, Next.js, JavaScript, HTML and CSS.
+
+I build integrated web applications, connecting reliable backend systems with responsive, user-focused interfaces, and I understand the full development lifecycle, from planning and data modeling to testing and deployment.
 
 I co-founded and led two team products, [Nervu.AI](https://yahiamohammed.vercel.app/work/nervu-ai) and [SolveIt](https://yahiamohammed.vercel.app/work/solveit), and built [Digi-Mart](https://yahiamohammed.vercel.app/work/digimart-digital-marketplace) on my own.
 
@@ -34,9 +36,11 @@ I co-founded and led two team products, [Nervu.AI](https://yahiamohammed.vercel.
 &nbsp;
 
 <table>
-<tr><td width="50%" valign="top"><b>Backend systems</b><br>Structured Laravel back ends with clear layers, validation and access control that teams can extend safely.</td><td width="50%" valign="top"><b>Full-stack applications</b><br>End-to-end products: a Laravel API or Blade app paired with a responsive React or server-rendered interface.</td></tr>
-<tr><td width="50%" valign="top"><b>APIs &amp; integrations</b><br>REST APIs for web clients, plus payments, AI and real-time services connected behind a stable contract.</td><td width="50%" valign="top"><b>E-commerce</b><br>Multi-vendor marketplace flows: catalog, checkout, seller onboarding, moderation and commission tracking.</td></tr>
-<tr><td width="50%" valign="top"><b>AI-powered applications</b><br>Product features built on language and speech models, with queued processing and results reported back to users.</td><td width="50%" valign="top"><b>Data &amp; business workflows</b><br>Relational schemas and admin dashboards that model real business processes and multi-role permissions.</td></tr>
+<tr><th align="left">Backend: primary specialization</th><th align="left">Frontend and full-stack: complementary</th></tr>
+<tr><td width="50%" valign="top"><b>Backend systems</b><br>Structured Laravel back ends with clear layers, validation, authentication and authorization that teams can extend safely.</td><td width="50%" valign="top"><b>Responsive web interfaces</b><br>Mobile-friendly interfaces in React.js, Next.js, JavaScript, HTML, CSS and Tailwind CSS.</td></tr>
+<tr><td width="50%" valign="top"><b>APIs &amp; integrations</b><br>REST APIs for web clients, plus payments, AI and real-time services connected behind a stable contract.</td><td width="50%" valign="top"><b>Frontend and backend integration</b><br>Interfaces wired to Laravel REST APIs, with authentication, validation and error states handled end to end.</td></tr>
+<tr><td width="50%" valign="top"><b>Data &amp; business workflows</b><br>Relational schemas, business rules and admin dashboards that model real processes and multi-role permissions.</td><td width="50%" valign="top"><b>Full-stack applications</b><br>Complete products, from database to interface, built and shipped as one integrated application.</td></tr>
+<tr><td width="50%" valign="top"><b>E-commerce</b><br>Multi-vendor marketplace flows: catalog, checkout, seller onboarding, moderation and commission tracking.</td><td width="50%" valign="top"><b>AI-powered applications</b><br>Features built on language and speech models, with queued processing and results reported back to users.</td></tr>
 </table>
 
 </div>
@@ -48,16 +52,19 @@ I co-founded and led two team products, [Nervu.AI](https://yahiamohammed.vercel.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/process-dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/process-light.webp">
-  <img src="assets/banners/process-light.webp" alt="Approach: from a clear plan to a reliable release, in three steps: plan, build, release." width="100%">
+  <img src="assets/banners/process-light.webp" alt="Approach: from a clear plan to a reliable release, in four steps: plan, build, test, release." width="100%">
 </picture>
 
 </div>
 
 <table>
 <tr>
-<td width="33%" valign="top"><b>Plan</b><br>Start from the business need, the users and the data model, so the build has a clear target.</td>
-<td width="33%" valign="top"><b>Build</b><br>Implement the API and interface in small, reviewable steps with validation and access rules in place.</td>
-<td width="34%" valign="top"><b>Release</b><br>Deploy, check it works for real users and keep it maintainable for the team.</td>
+<td width="50%" valign="top"><b>01 Plan</b><br>Start from the business need, the users and the data model, so the build has a clear target.</td>
+<td width="50%" valign="top"><b>02 Build</b><br>Implement the Laravel API and the responsive interface together, connected through REST, with validation and access rules in place.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>03 Test</b><br>Check behaviour with automated tests and real use before anything ships.</td>
+<td width="50%" valign="top"><b>04 Release</b><br>Deploy with Git-based workflows and keep the application maintainable for the team.</td>
 </tr>
 </table>
 
@@ -78,17 +85,17 @@ I co-founded and led two team products, [Nervu.AI](https://yahiamohammed.vercel.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/stackcore-dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/stackcore-light.webp">
-  <img src="assets/banners/stackcore-light.webp" alt="Core stack: Laravel as primary framework, PHP, MySQL for relational data, REST API design." width="100%">
+  <img src="assets/banners/stackcore-light.webp" alt="Core backend specialization: Laravel, PHP, MySQL, REST APIs. Complementary frontend: HTML5 and CSS3, JavaScript, React.js, Next.js, Tailwind CSS, connected through REST APIs." width="100%">
 </picture>
 
 <div align="center">
 
-<p><b>Laravel ecosystem</b> <sub>(used in the projects below)</sub><br>
-<code>Sanctum</code> <code>Queues &amp; jobs</code> <code>Cashier / Stripe</code> <code>Reverb</code> <code>Spatie permissions</code> <code>Blade</code></p>
-<p><b>Frontend &amp; data</b><br>
-<code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>PostgreSQL</code></p>
-<p><b>Tooling</b><br>
-<code>Git</code> <code>Docker</code></p>
+<p><b>Backend in practice</b><br>
+<code>Database design</code> <code>Authentication &amp; authorization</code> <code>Business logic</code> <code>API integration</code> <code>Sanctum</code> <code>Queues &amp; jobs</code> <code>Cashier / Stripe</code> <code>Reverb</code> <code>Spatie permissions</code> <code>Blade</code> <code>PostgreSQL</code></p>
+<p><b>Frontend in practice</b><br>
+<code>Responsive web development</code> <code>Frontend and backend integration</code> <code>TypeScript</code></p>
+<p><b>Supporting engineering</b><br>
+<code>Git &amp; GitHub</code> <code>AI integration</code> <code>Software testing</code> <code>Web application deployment</code> <code>Docker</code> <code>Full-stack application development</code></p>
 
 </div>
 
@@ -116,9 +123,9 @@ I co-founded and led two team products, [Nervu.AI](https://yahiamohammed.vercel.
   <sub><b>Co-founder &amp; Team Leader</b></sub>
   <p>An AI-powered interview platform: job seekers practise role-specific questions and receive a report, while companies run screening interviews and review the results.</p>
   <ul>
-    <li>Decoupled React front end and Laravel JSON API</li>
+    <li>React front end integrated with a Laravel REST API; responsive, Arabic (RTL) and English interface</li>
     <li>Queued, restartable AI pipeline that builds the final report</li>
-    <li>Stripe subscriptions through Laravel Cashier; Arabic and English interface</li>
+    <li>Stripe subscriptions through Laravel Cashier</li>
   </ul>
   <sub><code>Laravel · React · MySQL · REST API</code></sub><br>
   <sub><a href="https://yahiamohammed.vercel.app/work/nervu-ai">Case study</a> · <a href="https://nervu-ai.anasalharazeen.com/">Live site</a> · <a href="https://github.com/yahiaMelegil/interview-ai">Source</a></sub>
@@ -137,7 +144,7 @@ I co-founded and led two team products, [Nervu.AI](https://yahiamohammed.vercel.
   <sub><b>Co-founder &amp; Team Leader</b></sub>
   <p>A consultation platform where people describe a problem first, then get matched with a suitable verified expert, in Arabic or English.</p>
   <ul>
-    <li>API-first React and Laravel architecture with role-based access</li>
+    <li>API-first architecture: React and TypeScript interface on a Laravel REST API, with role-based access</li>
     <li>Explainable matching rules that record why an expert was or was not suggested</li>
     <li>Idempotent writes and an append-only ledger, on Stripe test mode</li>
   </ul>
@@ -158,7 +165,7 @@ I co-founded and led two team products, [Nervu.AI](https://yahiamohammed.vercel.
   <sub><b>Independent Developer</b></sub>
   <p>A multi-vendor marketplace for digital products with buyer, seller and admin sides: catalog, checkout, reviewed product uploads and commission tracking.</p>
   <ul>
-    <li>Server-rendered Laravel 11 application with 37 migrations</li>
+    <li>Server-rendered Laravel 11 application (Blade, JavaScript, CSS) with 37 migrations</li>
     <li>Separate user and admin authentication, roles and seller verification</li>
     <li>Product moderation workflow with review history</li>
   </ul>
@@ -199,7 +206,7 @@ Recent structured training, all listed with verification links on my [portfolio]
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/contact-dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/contact-light.webp">
-  <img src="assets/banners/contact-light.webp" alt="Let's build something useful. Open to backend and full-stack roles, freelance projects and technical collaboration." width="100%">
+  <img src="assets/banners/contact-light.webp" alt="Let's build something useful. Open to backend-focused full-stack roles, freelance projects and technical collaboration." width="100%">
 </picture>
 
 <p>
@@ -212,7 +219,7 @@ Recent structured training, all listed with verification links on my [portfolio]
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/footer-dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/footer-light.webp">
-  <img src="assets/banners/footer-light.webp" alt="YM. Full-Stack Developer, remote and worldwide." width="100%">
+  <img src="assets/banners/footer-light.webp" alt="YM. Backend-Focused Full-Stack Web Developer, remote." width="100%">
 </picture>
 
 </div>
